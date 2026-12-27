@@ -1,4 +1,4 @@
-# Contributing / ��ng g�p
+# Contributing / Đóng góp
 
 - Packages, repository and folder names use kebab-case (gon-env-core).
 - TypeScript functions/variables use camelCase; types use PascalCase; test names use *.test.ts.
@@ -8,4 +8,3 @@
 - Commits follow Conventional Commits: feat(core): add dotenv parser; fix(api): redact validation errors; docs: update quick start; ci: add publish workflow; test: cover malformed input.
 - Run npm ci and npm run check; run ruff check . and pytest -q in services/gon-api. Use synthetic values only.
 - Update docs and tests with behavior changes. Keep commits focused and avoid unrelated formatting.
-

@@ -1,4 +1,4 @@
-# Verification report � v0.1.0
+# Verification report — v0.1.0
 
 Local environment: Windows, Node.js 26.13.0, npm 11.20.0, Python 3.12.16.
 
@@ -9,9 +9,9 @@ Local environment: Windows, Node.js 26.13.0, npm 11.20.0, Python 3.12.16.
 - npm pack: verified package includes executable, SDK JS/types, README and LICENSE. Installed a locally packed tarball in an independent directory and tested imports and CLI help.
 - pytest: 6 tests passed; Ruff: passed. TestClient emitted a dependency deprecation warning about httpx.
 - Uvicorn HTTP smoke test: GET /health returned {"status":"ok"}.
-- All four GitHub YAML files parsed successfully.
+- The four initial GitHub YAML files parsed successfully.
 - Docker executable unavailable; actual container build/smoke test must be run via CI or a Docker-enabled host.
-- GitHub repo, Projects board, release tag and packages were not created or published in this local verification. See RELEASE.md and PROJECTS_SETUP.md.
+- The initial local verification preceded the GitHub release. See the GitHub release verification below for subsequent results.
 - This is a local verification, not an assurance of security for internet-facing deployments. API is designed for local use.
 
 

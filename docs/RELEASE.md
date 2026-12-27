@@ -1,8 +1,10 @@
 # Release checklist
 
-1. T?o repository public tr?ng gon-kit t?i https://github.com/new n?u ch�a t?n t?i. �?ng t?o th�m README ho?c license v? �? c� s?n.
-2. Ki?m tra npm ci, npm run check, Python pytest/Ruff v� Docker build. Git status ch? c� source v� fixtures gi?, kh�ng c� .env, .npmrc, .venv ho?c node_modules.
-3. Kh?i t?o git n?u ch�a c�, commit v� push main:
+Bản [v0.1.0](https://github.com/duongdvh/gon-kit/releases/tag/v0.1.0) đã được phát hành và kiểm thử. Các lệnh bên dưới mô tả quy trình khởi tạo và phát hành lần đầu. Khi phát hành bản tiếp theo, tăng phiên bản và tạo tag mới; không chạy lại tag `v0.1.0`.
+
+1. Tạo repository public trống gon-kit tại https://github.com/new nếu chưa tồn tại. Đừng tạo thêm README hoặc license vì đã có sẵn.
+2. Kiểm tra npm ci, npm run check, Python pytest/Ruff và Docker build. Git status chỉ có source và fixtures giả, không có .env, .npmrc, .venv hoặc node_modules.
+3. Khởi tạo git nếu chưa có, commit và push main:
 
 ```bash
 git init -b main
@@ -12,19 +14,18 @@ git remote add origin https://github.com/duongdvh/gon-kit.git
 git push -u origin main
 ```
 
-N?u �? c� origin ho?c repo kh�ng tr?ng, ki?m tra git remote -v v� git fetch origin tr�?c; t?o PR n?u main �? c� l?ch s?. Kh�ng force-push.
+Nếu đã có origin hoặc repo không trống, kiểm tra git remote -v và git fetch origin trước; tạo PR nếu main đã có lịch sử. Không force-push.
 
-4. Ki?m tra Actions ? CI xanh. T?o tag tr�ng phi�n b?n 0.1.0:
+4. Kiểm tra Actions → CI xanh. Tạo tag trùng phiên bản 0.1.0:
 
 ```bash
 git tag -a v0.1.0 -m "gon-kit MVP v0.1.0"
 git push origin v0.1.0
 ```
 
-5. Actions ? Publish ph?i xanh ? c? job npm v� docker. Workflow d�ng GITHUB_TOKEN v� quy?n packages: write. Kh�ng c?n th�m token c� nh�n v�o workflow. N?u publish b? t? ch?i, ki?m tra Actions permissions v� package �? t?n t?i; package c?n c?p quy?n ghi cho repo. npm version �? xu?t b?n kh�ng th? ghi ��: t�ng version n?u s?a l?i.
-6. V�o profile ? Packages, ki?m tra @duongdvh/gon-env phi�n b?n 0.1.0, gon-api tags 0.1.0 v� latest. Trong Package settings, ki?m tra gi� tr? visibility t?ng package (repo public kh�ng t? b?o �?m package public); chuy?n Public n?u s?n s�ng. npm v?n �?i x�c th?c ngay c? public, GHCR public c� th? pull anonymous. Xem [GitHub package access](https://docs.github.com/en/packages/learn-github-packages/configuring-a-packages-access-control-and-visibility).
-7. Ki?m tra c�i npm v?i PAT classic read:packages v� Docker pull/health nh� README. T?o GitHub Release ghi changelog t? tag; ghi r? gi?i h?n. T?o board theo PROJECTS_SETUP.md.
-8. B?n ti?p theo: t�ng �?ng nh?t version trong package.json g?c, hai package.json con, lockfile v� FastAPI app version; ch?y test, commit/PR, tag phi�n b?n m?i sau khi CI xanh.
+5. Actions → Publish phải xanh ở cả job npm và docker. Workflow dùng GITHUB_TOKEN và quyền packages: write. Không cần thêm token cá nhân vào workflow. Nếu publish bị từ chối, kiểm tra Actions permissions và package đã tồn tại; package cần cấp quyền ghi cho repo. npm version đã xuất bản không thể ghi đè: tăng version nếu sửa lỗi.
+6. Vào profile → Packages, kiểm tra @duongdvh/gon-env phiên bản 0.1.0, gon-api tags 0.1.0 và latest. Trong Package settings, kiểm tra giá trị visibility từng package (repo public không tự bảo đảm package public); chuyển Public nếu sẵn sàng. npm vẫn đòi xác thực ngay cả public, GHCR public có thể pull anonymous. Xem [GitHub package access](https://docs.github.com/en/packages/learn-github-packages/configuring-a-packages-access-control-and-visibility).
+7. Kiểm tra cài npm với PAT classic read:packages và Docker pull/health như README. Tạo GitHub Release ghi changelog từ tag; ghi rõ giới hạn. Tạo board theo PROJECTS_SETUP.md.
+8. Bản tiếp theo: tăng đồng nhất version trong package.json gốc, hai package.json con, lockfile và FastAPI app version; chạy test, commit/PR, tag phiên bản mới sau khi CI xanh.
 
-Kh�ng push tag khi CI ch�a xanh. Docker latest ��?c c?p nh?t m?i khi publish tag stable. D�ng tag c? th? khi tri?n khai.
-
+Không push tag khi CI chưa xanh. Docker latest được cập nhật mỗi khi publish tag stable. Dùng tag cụ thể khi triển khai.

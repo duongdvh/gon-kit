@@ -19,7 +19,7 @@ function run(): number {
     const example = parseEnv(readFileSync(values.example!, 'utf8'));
     const result = diffEnv(actual, example);
     if (values.json) console.log(JSON.stringify(result));
-    else for (const [kind, keys] of Object.entries(result)) console.log(kind + ': ' + (keys.join(', ') || '�'));
+    else for (const [kind, keys] of Object.entries(result)) console.log(kind + ': ' + (keys.join(', ') || '—'));
     return values.strict && (result.missing.length || result.empty.length) ? 1 : 0;
   } catch {
     console.error('gon-env: invalid arguments, unreadable file or malformed dotenv syntax.');
@@ -27,4 +27,3 @@ function run(): number {
   }
 }
 process.exitCode = run();
-

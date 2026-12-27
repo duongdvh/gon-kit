@@ -14,6 +14,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check UTF-8 text encoding
+        run: node scripts/check-text-encoding.mjs
       - run: npm ci --no-audit --no-fund
       - run: npm run check
       - run: npm pack --workspace @duongdvh/gon-env --dry-run

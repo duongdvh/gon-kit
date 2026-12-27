@@ -1,6 +1,6 @@
 # gon-kit
 
-[Ti?ng Vi?t](README.md) � [Project roadmap](docs/PROJECTS_SETUP.md) · [Release v0.1.0](https://github.com/duongdvh/gon-kit/releases/tag/v0.1.0) · [Verification](docs/VERIFICATION.md)
+[Tiếng Việt](README.md) · [Project roadmap](docs/PROJECTS_SETUP.md) · [Release v0.1.0](https://github.com/duongdvh/gon-kit/releases/tag/v0.1.0) · [Verification](docs/VERIFICATION.md)
 
 [![CI](https://github.com/duongdvh/gon-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/duongdvh/gon-kit/actions/workflows/ci.yml)
 [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -39,7 +39,7 @@ Both commands compare the same files. Exit codes: 0 for success or findings with
 
 ## npm package and SDK
 
-After a successful release, configure a local ignored .npmrc:
+Version 0.1.0 is published. Configure a local ignored `.npmrc` to install it:
 
 ```ini
 @duongdvh:registry=https://npm.pkg.github.com
@@ -60,7 +60,7 @@ console.log(diffEnv(actual, parseEnv('PORT=\nTOKEN=\nHOST=')));
 console.log(validateEnv(actual, ['PORT', 'TOKEN']));
 ```
 
-The parser supports BOM, CRLF, export, comments, blank lines, single/double quotes, multiline quoted values, equals in values and common double-quoted escapes. Keys match [A-Za-z_][A-Za-z0-9_]*, duplicate keys use the last assignment, and unquoted # begins a comment. Invalid syntax is rejected. No interpolation or shell execution. Results are sorted. Diff includes every actual empty value; validation checks only required keys. Quoted whitespace and 0 are nonempty.
+The parser supports BOM, CRLF, export, comments, blank lines, single/double quotes, multiline quoted values, equals in values and common double-quoted escapes. Keys match `[A-Za-z_][A-Za-z0-9_]*`, duplicate keys use the last assignment, and unquoted # begins a comment. Invalid syntax is rejected. No interpolation or shell execution. Results are sorted. Diff includes every actual empty value; validation checks only required keys. Quoted whitespace and 0 are nonempty.
 
 ## API and Docker
 
@@ -99,6 +99,4 @@ The multi-stage image runs as UID 10001. This API has no authentication, TLS or 
 
 ## GitHub and contributing
 
-See [Projects setup](docs/PROJECTS_SETUP.md), [Release checklist](docs/RELEASE.md) and [Contribution rules](CONTRIBUTING.md). CI runs SDK, CLI, API and container checks. A matching version tag triggers npm and GHCR publishing. Version 0.1.0 was published to GitHub Packages and passed independent install/pull smoke tests. See the verification report. Package visibility must be checked separately after first publication. [MIT](LICENSE).
-
-
+See [Projects setup](docs/PROJECTS_SETUP.md), [Release checklist](docs/RELEASE.md) and [Contribution rules](CONTRIBUTING.md). CI runs SDK, CLI, API and container checks. A matching version tag triggers npm and GHCR publishing. Version 0.1.0 was published to GitHub Packages and passed independent install/pull smoke tests. See the verification report. The [npm package](https://github.com/users/duongdvh/packages/npm/package/gon-env) and [container image](https://github.com/users/duongdvh/packages/container/package/gon-api) are public. [MIT](LICENSE).
