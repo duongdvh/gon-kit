@@ -1,6 +1,6 @@
 # gon-kit
 
-[Ti?ng Vi?t](README.md) � [Project roadmap](docs/PROJECTS_SETUP.md)
+[Ti?ng Vi?t](README.md) � [Project roadmap](docs/PROJECTS_SETUP.md) · [Release v0.1.0](https://github.com/duongdvh/gon-kit/releases/tag/v0.1.0) · [Verification](docs/VERIFICATION.md)
 
 [![CI](https://github.com/duongdvh/gon-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/duongdvh/gon-kit/actions/workflows/ci.yml)
 [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -99,6 +99,6 @@ The multi-stage image runs as UID 10001. This API has no authentication, TLS or 
 
 ## GitHub and contributing
 
-See [Projects setup](docs/PROJECTS_SETUP.md), [Release checklist](docs/RELEASE.md) and [Contribution rules](CONTRIBUTING.md). CI runs SDK, CLI, API and container checks. A matching version tag triggers npm and GHCR publishing. Package badges are links, not evidence of a successful release. Package visibility must be checked separately after first publication. [MIT](LICENSE).
+See [Projects setup](docs/PROJECTS_SETUP.md), [Release checklist](docs/RELEASE.md) and [Contribution rules](CONTRIBUTING.md). CI runs SDK, CLI, API and container checks. A matching version tag triggers npm and GHCR publishing. Version 0.1.0 was published to GitHub Packages and passed independent install/pull smoke tests. See the verification report. Package visibility must be checked separately after first publication. [MIT](LICENSE).
 
 
