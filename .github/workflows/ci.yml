@@ -37,8 +37,8 @@ jobs:
       - run: docker build -t gon-api:test services/gon-api
       - run: |
           docker run -d --name gon-api -p 127.0.0.1:8000:8000 gon-api:test
-          trap 'docker rm -f gon-api' EXIT
-          curl -fsS --retry 15 --retry-connrefused --retry-delay 1 http://127.0.0.1:8000/health
+          trap 'docker logs gon-api; docker rm -f gon-api' EXIT
+          test "$(curl -fsS --retry 20 --retry-all-errors --retry-delay 1 --max-time 5 http://127.0.0.1:8000/health)" = '{"status":"ok"}'
           test "$(docker exec gon-api id -u)" = 10001
 
 
