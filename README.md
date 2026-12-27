@@ -69,7 +69,7 @@ console.log(diffEnv(actual, parseEnv('PORT=\nTOKEN=\nHOST=')));
 console.log(validateEnv(actual, ['PORT', 'TOKEN']));
 ```
 
-Parser hỗ trợ BOM, CRLF, export, comment `#`, dòng trống, dấu nháy đơn/kép (kể cả nhiều dòng), dấu `=` trong giá trị và escape n/r/dấu nháy/gạch chéo trong chuỗi kép. Key theo dạng `[A-Za-z_][A-Za-z0-9_]*`. key trùng lấy giá trị cuối. `#` ngoài chuỗi đã quote là comment. Không nội suy biến, không thực thi shell. Dòng sai cú pháp bị từ chối. `missing`, `extra`, `empty` đều sắp xếp theo tên, `empty` của `diff` gồm tất cả key thực tế có giá trị chuỗi rỗng; `validate` chỉ xét `required_keys`. Khoảng trắng bên trong dấu nháy và giá trị 0 được coi là không rỗng.
+Parser hỗ trợ BOM, CRLF, export, comment `#`, dòng trống, dấu nháy đơn/kép (kể cả nhiều dòng), dấu `=` trong giá trị và escape n/r/dấu nháy/gạch chéo trong chuỗi kép. Key theo dạng `[A-Za-z_][A-Za-z0-9_]*`. Key trùng lấy giá trị cuối. `#` ngoài chuỗi đã quote là comment. Không nội suy biến, không thực thi shell. Dòng sai cú pháp bị từ chối. `missing`, `extra`, `empty` đều sắp xếp theo tên, `empty` của `diff` gồm tất cả key thực tế có giá trị chuỗi rỗng; `validate` chỉ xét `required_keys`. Khoảng trắng bên trong dấu nháy và giá trị 0 được coi là không rỗng.
 
 ## 3. FastAPI
 
