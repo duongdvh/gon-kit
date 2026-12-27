@@ -1,0 +1,25 @@
+{
+  "name": "gon-kit",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+  },
+  "scripts": {
+    "build": "npm run build -w @duongdvh/gon-env && npm run build -w @duongdvh/gon-env-cli && node scripts/bundle-cli.mjs",
+    "lint": "eslint packages scripts",
+    "test": "vitest run packages/gon-env-core/tests && node --test packages/gon-env-cli/tests/cli.test.mjs",
+    "check": "npm run lint && npm run build && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.26.0",
+    "@types/node": "22.15.3",
+    "eslint": "9.39.5",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
+  }
+}

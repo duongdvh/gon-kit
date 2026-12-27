@@ -1,0 +1,19 @@
+name: Feature request
+description: Propose a small improvement.
+title: "[Feature] "
+labels: ["feat"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria
+      description: Describe observable results and tests. Do not include secrets.
+    validations:
+      required: true
+

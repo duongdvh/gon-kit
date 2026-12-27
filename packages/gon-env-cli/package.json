@@ -1,0 +1,15 @@
+{
+  "name": "@duongdvh/gon-env-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "gon-env": "./dist/bin.js"
+  },
+  "dependencies": {
+    "@duongdvh/gon-env": "0.1.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  }
+}
