@@ -1,4 +1,19 @@
+<p align="right"><a href="./README.md"><img alt="Tiếng Việt" src="https://img.shields.io/badge/VN-Ti%E1%BA%BFng%20Vi%E1%BB%87t-138c78?style=for-the-badge"></a> <a href="./README.en.md"><img alt="English" src="https://img.shields.io/badge/EN-English-355d91?style=for-the-badge"></a></p>
+
 # gon-kit
+<p align="center"><strong>Bộ công cụ local-first kiểm tra dotenv với SDK, CLI và API.</strong></p>
+<p align="center">[GitHub](https://github.com/duongdvh/gon-kit)</p>
+<p align="center"><img src="docs/images/overview.svg" width="880" alt="gon-kit"></p>
+<p align="center"><sub>Minh họa tính năng, không phải ảnh chụp ứng dụng.</sub></p>
+
+| Điểm nổi bật | Mô tả |
+|---|---|
+| 01 | TypeScript SDK |
+| 02 | Node.js CLI |
+| 03 | FastAPI |
+
+---
+
 
 [English](README.en.md) · [Lộ trình / Projects](docs/PROJECTS_SETUP.md) · [Release v0.1.0](https://github.com/duongdvh/gon-kit/releases/tag/v0.1.0) · [Kết quả kiểm thử](docs/VERIFICATION.md)
 
