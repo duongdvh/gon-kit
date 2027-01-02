@@ -16,21 +16,6 @@ Concept illustration.
 
 Public demo URL: **[CẦN BỔ SUNG]**. Run locally using the instructions below.
 
-## Table of contents
-
-- [Introduction](#introduction)
-- [Features](#features)
-- [Technology](#technology)
-- [System requirements and installation](#system-requirements-and-installation)
-- [Usage](#usage)
-- [Configuration](#configuration)
-- [Directory structure](#directory-structure)
-- [Testing](#testing)
-- [Roadmap](#roadmap)
-- [Contributing](#contributing)
-- [FAQ](#faq)
-- [License and contact](#license-and-contact)
-
 ## Introduction
 
 For developers validating and comparing environment keys between `.env` and templates.
